@@ -1,0 +1,6 @@
+,v1anom to v2,v1anom to v3,v1anom to v4,v2anom to v3,v2anom to v4,v3anom to v4,v12anom to v21,v23anom to v32,v34anom to v43
+TP,0,0,0,0,0,1,0,1,1
+TP+FP,1,0,0,0,0,0,1,0,0
+FP,2,3,2,4,4,3,2,1,3
+TN,7,93,90,95,93,5,0,0,0
+FN,197,158,157,155,152,240,197,154,240

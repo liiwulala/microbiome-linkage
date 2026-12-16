@@ -1,0 +1,6 @@
+,visit1 to visit2,visit1 to visit3,visit1 to visit4,visit2 to visit3,visit2 to visit4,visit3 to visit4,visit1_next to visit2_prev,visit2_next to visit3_prev,visit3_next to visit4_prev
+TP,130,40,40,47,40,175,127,44,174
+TP+FP,0,0,0,0,0,1,0,0,1
+FP,0,1,1,0,0,0,0,0,0
+TN,7,94,90,98,94,5,0,0,0
+FN,70,119,118,109,115,68,73,112,69

@@ -1,0 +1,6 @@
+,v1synth to v2,v1synth to v3,v1synth to v4,v2synth to v3,v2synth to v4,v3synth to v4,v12synth to v21,v23synth to v32,v34synth to v43
+TP,0,0,0,0,0,0,0,0,0
+TP+FP,0,0,0,0,0,0,0,0,0
+FP,0,0,0,0,0,0,0,0,0
+TN,7,95,91,98,94,5,0,0,0
+FN,200,159,158,156,155,244,200,156,244
